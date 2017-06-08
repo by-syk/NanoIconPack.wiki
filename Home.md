@@ -1,7 +1,7 @@
 + [二次开发步骤](https://github.com/by-syk/NanoIconPack/wiki/%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91%E6%AD%A5%E9%AA%A4)
 
 帮助：
-+ [正确地修改APP包名]()
++ [正确地修改APP包名](https://github.com/by-syk/NanoIconPack/wiki/%E3%80%8C%E5%B8%AE%E5%8A%A9%E3%80%8D%E4%B9%8B%E6%AD%A3%E7%A1%AE%E5%9C%B0%E4%BF%AE%E6%94%B9APP%E5%8C%85%E5%90%8D)
 + [获取APP的包名和启动项参数](https://github.com/by-syk/NanoIconPack/wiki/%E3%80%8C%E5%B8%AE%E5%8A%A9%E3%80%8D%E4%B9%8B%E8%8E%B7%E5%8F%96APP%E7%9A%84%E5%8C%85%E5%90%8D%E5%92%8C%E5%90%AF%E5%8A%A8%E9%A1%B9%E5%8F%82%E6%95%B0)
 
 增强个性化：
