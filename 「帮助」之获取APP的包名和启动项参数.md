@@ -18,7 +18,7 @@
 
 + NanoIconPack APP代码速查接口已开放。[试试](http://by-syk.com:8081/nanoiconpack)
   
-  这个是我基于 Nodejs 编写的小程序，带学带练，有待完善，仅供测试。
+  这个是我基于 Nodejs 编写的小程序，带学带练，有待完善，仅供测试。数据源为来自各个图标包的图标申请。
 
   ![NanoQuery](https://github.com/by-syk/NanoIconPack/raw/master/art/nanoquery.png)
 
