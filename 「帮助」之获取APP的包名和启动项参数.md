@@ -1,6 +1,6 @@
 ### 如何获取APP的<u>包名（Package name）</u>和 <u>启动项（Launcher activity）</u> 这两个参数？
 
-+ Sample APP 已经提供了这个功能，用于快速获取已安装APP的代码。
++ NanoIconPack 在 APP 内已经提供了这个功能，用于快速获取已安装APP的代码。在「未适配」页面长按列表项会出现复制选项。
   
   ![Nano](https://github.com/by-syk/NanoIconPack/raw/master/art/screenshot_nano_page_lost_1.png)
   
