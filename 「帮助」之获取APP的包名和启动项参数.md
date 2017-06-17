@@ -16,7 +16,7 @@
 
   ![tool-demo](https://github.com/by-syk/NanoIconPack/raw/master/tools/java/out/AppCodeGetter.png)
 
-+ NanoIconPack APP代码速查接口已开放。[试试](http://by-syk.com:8081/nanoiconpack)
++ NanoIconPack APP代码速查接口已开放。[试试 http://nano.by-syk.com](http://nano.by-syk.com)
   
   这个是我基于 Nodejs 编写的小程序，带学带练，有待完善，仅供测试。数据源为来自各个图标包的图标申请。
 
