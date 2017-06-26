@@ -3,6 +3,7 @@
 帮助：
 + [正确地修改APP包名](https://github.com/by-syk/NanoIconPack/wiki/%E3%80%8C%E5%B8%AE%E5%8A%A9%E3%80%8D%E4%B9%8B%E6%AD%A3%E7%A1%AE%E5%9C%B0%E4%BF%AE%E6%94%B9APP%E5%8C%85%E5%90%8D)
 + [获取APP的包名和启动项参数](https://github.com/by-syk/NanoIconPack/wiki/%E3%80%8C%E5%B8%AE%E5%8A%A9%E3%80%8D%E4%B9%8B%E8%8E%B7%E5%8F%96APP%E7%9A%84%E5%8C%85%E5%90%8D%E5%92%8C%E5%90%AF%E5%8A%A8%E9%A1%B9%E5%8F%82%E6%95%B0)
++ [a](https://github.com/by-syk/NanoIconPack/wiki/%E4%BC%98%E7%A7%80%E5%9B%BE%E6%A0%87%E5%8C%85-appfilter.xml-%E5%AE%8C%E6%95%B4%E5%8F%82%E8%80%83)
 
 增强个性化：
 + [主题色](https://github.com/by-syk/NanoIconPack/wiki/%E3%80%8C%E5%A2%9E%E5%BC%BA%E4%B8%AA%E6%80%A7%E5%8C%96%E3%80%8D%E4%B9%8B%E4%B8%BB%E9%A2%98%E8%89%B2)
