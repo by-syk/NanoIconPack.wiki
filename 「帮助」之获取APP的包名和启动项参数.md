@@ -20,7 +20,7 @@
   
   这个是我基于 Nodejs 编写的小程序，带学带练，有待完善，仅供测试。数据源为来自各个图标包的图标申请。
 
-  ![NanoQuery](https://github.com/by-syk/NanoIconPack/raw/master/art/nanoquery.png)
+  ![NanoQuery](https://github.com/by-syk/NanoIconPack/raw/master/art/nano_query.png)
 
 
 ### XML资源注入工具
