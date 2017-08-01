@@ -21,16 +21,3 @@
   这个是我基于 Nodejs 编写的小程序，带学带练，有待完善，仅供测试。数据源为来自各个图标包的图标申请。
 
   ![NanoQuery](https://github.com/by-syk/NanoIconPack/raw/master/art/nano_query.png)
-
-
-### XML资源注入工具
-
-  这是一款针对 NanoIconPack 编写的Java命令行工具，方便快速添加图标及其配置。[试试](https://github.com/by-syk/NanoIconPack/tree/master/tools/java/out)
-  
-  手动添加参数：
-  
-  ![tool-demo](https://github.com/by-syk/NanoIconPack/raw/master/tools/java/out/ResInjection_manually.png)
-  
-  自动解析参数：
-  
-  ![tool-demo](https://github.com/by-syk/NanoIconPack/raw/master/tools/java/out/ResInjection_automatically.png)
